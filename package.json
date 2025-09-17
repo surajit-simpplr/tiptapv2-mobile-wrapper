@@ -1,0 +1,62 @@
+{
+  "name": "my-tiptap-react-app",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "./",
+  "dependencies": {
+    "@harnessio/ff-javascript-client-sdk": "^1.4.10",
+    "@simpplr/athena-harness": "^4.0.4",
+    "@simpplr/athena-hooks": "1.21.0",
+    "@simpplr/athena-ui": "30.17.0",
+    "@simpplr/athena-utils": "^5.0.0",
+    "@simpplr/native-video": "2.25.1",
+    "@simpplr/tiptap-editor": "^0.69.1",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.2.0",
+    "@testing-library/user-event": "^13.5.0",
+    "@types/react": "^19.1.8",
+    "final-form": "^4.20.1",
+    "framer-motion": "^6.2.8",
+    "glob-to-regexp": "^0.4.1",
+    "i18next": "^21.6.11",
+    "i18next-browser-languagedetector": "^8.0.0",
+    "i18next-http-backend": "^2.5.2",
+    "lodash": "^4.17.21",
+    "luxon": "^2.3.0",
+    "prop-types": "^15.8.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-final-form": "^6.5.1",
+    "react-i18next": "^14.1.2",
+    "react-query": "3.39.1",
+    "react-router-dom": "^6.2.1",
+    "react-scripts": "5.0.1",
+    "resumablejs": "^1.1.0",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
